@@ -4,12 +4,12 @@
 	inputs = {
 		# Commit does not correspond to a tag.
 		# Updating to latest commit generally follows unstable branch.
-		nixpkgs.url = "github:NixOS/nixpkgs/b1b875982b17dabde9b4a37f3e229e74913e6db3";
+		nixpkgs.url = "github:NixOS/nixpkgs/943bc69786ef5d61a7c953dd7fc3c02fd0c9f1dc";
 		# Commit does not correspond to a tag.
-		flake-parts.url = "github:hercules-ci/flake-parts/8b9498dace8a531cef6972cadcd042591fbc49ad";
+		flake-parts.url = "github:hercules-ci/flake-parts/024633cd702b10285db5cb19b40ad48d2399ba60";
 		flake-checker = {
 			# Commit corresponds to tag v0.2.13.
-			url = "github:DeterminateSystems/flake-checker/ec67ebf5b7a666b3509006c3e2ce5e7dfbcaaf38";
+			url = "github:DeterminateSystems/flake-checker/cddc8afc9733e3ff695df50f2be3d8d85345c9eb";
 			inputs.nixpkgs.follows = "nixpkgs";
 		};
 	};
